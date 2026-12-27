@@ -1,0 +1,99 @@
+#EXTM3U
+#EXTINF:-1,TELECITY LOMBARDIA
+https://64b16f23efbee.streamlock.net/telecitylombardia/telecitylombardia/playlist.m3u8
+#EXTINF:-1,7 GOLD
+https://streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S58803518/OOZape6Nxp4H/chunklist.m3u8
+#EXTINF:-1,TV 33HD
+https://64b16f23efbee.streamlock.net:443/tv33tn/tv33tn/playlist.m3u8
+#EXTINF:-1,Telecity Piemonte
+https://64b16f23efbee.streamlock.net/telecitypiemonte/telecitypiemonte/playlist.m3u8
+#EXTINF:-1,Umbria TV
+https://umbriatv.stream.rubidia.it:8083/live/umbriatv/playlist.m3u8
+#EXTINF:-1,Telecity Lombardia
+https://64b16f23efbee.streamlock.net/telecitylombardia/telecitylombardia/playlist.m3u8
+#EXTINF:-1,7Gold Emilia Romagna
+https://dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S58803518/OOZape6Nxp4H/playlist.m3u8
+#EXTINF:-1,TV33 Bolzano
+https://64b16f23efbee.streamlock.net/tv33bz/tv33bz/playlist.m3u8
+#EXTINF:-1,TV33 Trento
+https://64b16f23efbee.streamlock.net/tv33tn/tv33tn/playlist.m3u8
+#EXTINF:-1,Easy TV
+https://diretta.arcapuglia.it:8080/live/easytv/index.m3u8
+#EXTINF:-1,Telecity Valle d'Aosta
+https://64b16f23efbee.streamlock.net/telecityvda/telecityvda/playlist.m3u8
+#EXTINF:-1,Telecity Liguria
+https://64b16f23efbee.streamlock.net/telecitypiemonte/telecitypiemonte/playlist.m3u8
+#EXTINF:-1,TeleGenova
+https://64b16f23efbee.streamlock.net/telegenova/telegenova/playlist.m3u8
+#EXTINF:-1,Teleuniverso
+https://stream.ets-sistemi.it:19360/teleuniverso/teleuniverso.m3u8
+#EXTINF:-1,Rete 8 Vga
+https://dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S29887338/irn4sIk4aeF2/playlist.m3u8
+#EXTINF:-1,TMW Radio TV
+https://5e53c5849c731.streamlock.net/TMWRadioTV/smil:TMWRadioTV.smil/playlist.m3u8
+#EXTINF:-1,SuperTennis
+https://live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c0-16/restreamer/outgest/aa3673f1-e178-44a9-a947-ef41db73211a/manifest.m3u8
+#EXTINF:-1,SportItalia Solocalcio
+https://edge-001.streamup.eu/sportitalia/sisolocalcio_abr/playlist.m3u8
+#EXTINF:-1,SportItalia Primavera TV
+https://edge-001.streamup.eu/sportitalia/silive24_abr/playlist.m3u8
+#EXTINF:-1,SportItalia HD Plus
+https://edge-001.streamup.eu/sportitalia/sihd_abr2/playlist.m3u8
+#EXTINF:-1,Il61
+https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8
+#EXTINF:-1,Telecity Valle d'Aosta
+https://64b16f23efbee.streamlock.net/telecityvda/telecityvda/playlist.m3u8
+#EXTINF:-1,TeleRent 7Gold
+https://5db313b643fd8.streamlock.net/telerent/telerent/playlist.m3u8
+#EXTINF:-1,Video Calabria
+https://a8a02dd9a49a4fc9810743615c65ab73.msvdn.net/live/S76734991/i6NeNqLYaspb/playlist.m3u8
+#EXTINF:-1,Italia 7
+https://5f11919dca3bd.streamlock.net/italia7/italia7/playlist.m3u8
+#EXTINF:-1,Gold TV
+https://5f11919dca3bd.streamlock.net/goldtv/goldtv/playlist.m3u8
+#EXTINF:-1,Odeon 24 Sardegna
+https://5f11919dca3bd.streamlock.net/odeon24sa/_definst_/odeon24sa/chunklist_w877921521.m3u8
+#EXTINF:-1,Telenova
+https://64b16f23efbee.streamlock.net/telenova/telenova/playlist.m3u8
+#EXTINF:-1,èTV Marche
+https://5f11919dca3bd.streamlock.net/E-TvMarche/_definst_/myStream/chunklist_w872138839.m3u8
+#EXTINF:-1,Tennis Channel T2
+https://amg01444-amg01444c2-freelivesports-emea-11541.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01444-tennischannelfast-tennischannelus-freelivesportsemea/playlist.m3u8?channel_name=Tennis%20Channel%20T2&content_genre=Sport,Tennis&rating=G&language=US&provider=FreeLiveSports&us_privacy=%5BUS_PRIVACY%5D&gdpr=%5BGDPR%5D&gdpr_consent=%5BCONSENT_STRING%5D&coppa=0&content_livestream=1&p=sportstribal&url=%5BREF%5D&lmt=%5BLAT%5D&did=%5BDEVICE_ID%5D
+#EXTINF:-1,EUROSPORT 1
+http://88.212.7.14/live/esp1_hun/index.m3u8
+#EXTINF:-1,EUROSPORT 2
+http://88.212.7.14/live/esp2_hun/index.m3u8
+#EXTINF:-1,ZDF
+https://dash2.antik.sk/live/test_zdf_avc_25p/playlist.m3u8
+#EXTINF:-1,Rete 7
+https://stream.ets-sistemi.it:2020/hls/rete7-live/rete7-live.m3u8
+#EXTINF:-1,TELEMAXTV
+https://livetv.telemaxtv.it/hls/mystream.m3u8
+#EXTINF:-1,TELE NORBA
+https://live-telenorba.cdn.netrw.it/telenorba/hls/ccr/telenorba/master.m3u8?start=now-2h
+#EXTINF:-1,ETV MARCHE
+https://5f11919dca3bd.streamlock.net/E-TvMarche/_definst_/myStream/chunklist_w790849032.m3u8
+#EXTINF:-1,TENNIS CHANNEL 2
+https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
+#EXTINF:-1,Golazo Network Serie A
+https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
+#EXTINF:-1,Tennis Channel
+https://amg01444-tennischannelth-tennischde-samsungch-jp1l8.amagi.tv/playlist/amg01444-tennischannelth-tennischde-samsungch/playlist.m3u8
+#EXTINF:-1,RBN
+https://d11lloskz6zsj6.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fit9eg93mhu72/index.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.consent=%7BTC_STRING%7D&ads.ssai_vendor=SSSLIVE&ads.service_id=ITBD2300001MT
+#EXTINF:-1,TU Day
+https://stream.ets-sistemi.it:19360/tuday/tuday.m3u8
+#EXTINF:-1,Rete7
+https://stream.ets-sistemi.it:2020/hls/rete7-live/rete7-live.m3u8
+#EXTINF:-1,E-TV Umbria
+https://5f11919dca3bd.streamlock.net/E-TvUmbria/_definst_/myStream/chunklist_w1151413772.m3u8
+#EXTINF:-1,Italia 7
+https://5f11919dca3bd.streamlock.net/italia7/italia7/italia7/playlist.m3u8
+#EXTINF:-1,telepadova
+https://vdnwndmsa1-3ab45cf9f7314a75b436485ad5a0de31.msvdn.net/live/S8666535/Dz5Z8RRQqh7z/chunklist.m3u8
+#EXTINF:-1,TOP CALCIO 24 HD
+https://vdnwndmsb1-9073d16bd4474fe1ab6625d551a686e9.msvdn.net/live/S30879279/dP3fXYZZlNUe/chunklist.m3u8
+#EXTINF:-1,Telelombardia
+https://streamcdnr18-cb0b3a0b3ff844c895cb6b3b3857d250.msvdn.net/live/S63717959/byRasW9zKG7M/chunklist.m3u8
+#EXTINF:-1,Antenna 3
+https://vdnwndmsa2-69d13b8719f84a4ab08d78fb55835c83.msvdn.net/live/S18560563/efjhfc0brANp/chunklist.m3u8
